@@ -3,7 +3,7 @@
 client_id = "df3ccbff0d7c31c482d6bda1a80a4285"
 name = "testwishlist"
 handle = "testwishlist-1"
-application_url = "https://hidden-career-population-nightmare.trycloudflare.com"
+application_url = "https://attached-elephant-mexico-rolls.trycloudflare.com"
 embedded = true
 
 [build]
@@ -17,9 +17,9 @@ scopes = "write_products"
 
 [auth]
 redirect_urls = [
-  "https://hidden-career-population-nightmare.trycloudflare.com/auth/callback",
-  "https://hidden-career-population-nightmare.trycloudflare.com/auth/shopify/callback",
-  "https://hidden-career-population-nightmare.trycloudflare.com/api/auth/callback"
+  "https://attached-elephant-mexico-rolls.trycloudflare.com/auth/callback",
+  "https://attached-elephant-mexico-rolls.trycloudflare.com/auth/shopify/callback",
+  "https://attached-elephant-mexico-rolls.trycloudflare.com/api/auth/callback"
 ]
 
 [webhooks]
